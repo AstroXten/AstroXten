@@ -2,6 +2,6 @@
 
 <p align="center">
   <a href="https://flux-woad-omega.vercel.app/">
-    <img src="https://img.shields.io/badge/OPEN%20SITE-ffffff?style=flat&logo=vercel&logoColor=black" alt="Open Site" width="800">
+    <img src="https://img.shields.io/badge/OPEN%20SITE-ffffff?style=flat-square&logo=vercel&logoColor=black" alt="Open Site" width="800">
   </a>
 </p>
